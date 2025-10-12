@@ -38,3 +38,5 @@ from a curated collection. But, ideally, you should set a local file path for
 the specified image.
 
 If you don't want to set an image, use `layout: default`.
+
+<!-- Auto-update: 2025-10-12T19:39:37.533809 -->
